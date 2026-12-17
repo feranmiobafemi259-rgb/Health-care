@@ -1,0 +1,6 @@
+{
+  "name": "Alderwood Health",
+  "description": "Integrated primary, specialty, and diagnostic healthcare organization offering coordinated medical care across 14 regional clinics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
